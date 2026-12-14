@@ -14,8 +14,10 @@ sale, applies a percentage discount, and can void the most recent transaction.
 
 ```
 lib/
-  cash_register.py            # CashRegister class
+  cash_register.py                # CashRegister class
   testing/cash_register_test.py   # pytest suite
+images/
+  Tests.png                       # screenshot of passing tests
 ```
 
 ## Setup
@@ -62,7 +64,9 @@ register.void_last_transaction()       # removes the macbook from items/total
 python -m pytest -v
 ```
 
-All 14 tests should pass.
+All 14 tests should pass:
+
+![Tests passing](images/Tests.png)
 
 ## Notes
 
